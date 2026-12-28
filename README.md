@@ -1,6 +1,7 @@
 Ex.No.9 – Exploration of Prompting Techniques for Image and Video Generation
 
 Reg. No.: 212225040262
+
 Name: Muhammad Irfan
 
 Aim
